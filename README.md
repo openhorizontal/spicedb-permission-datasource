@@ -1,1 +1,1 @@
-# SpiceDB Permission Datasource
+# SpiceDB Datasource
