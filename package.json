@@ -1,5 +1,5 @@
 {
-  "name": "@openhorizontal/spicedb-permission-datasource",
+  "name": "@openhorizontal/spicedb-datasource",
   "version": "1.0.0",
   "description": "",
   "main": "dist/index.cjs",

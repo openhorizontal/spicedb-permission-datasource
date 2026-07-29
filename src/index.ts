@@ -15,7 +15,7 @@ export type PermissionKey = {
   subjectId: string;
 };
 
-export class PermissionDataSource {
+export class SpiceDBDataSource {
   private client: ClientType;
 
   constructor(client: ClientType) {
