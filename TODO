@@ -1,0 +1,2 @@
+1. Upgrade to TS7 (currently breaks "dts" in tsup.config.ts)
+2. Investigate how to integrate caching
